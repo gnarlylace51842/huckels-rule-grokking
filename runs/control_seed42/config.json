@@ -1,0 +1,20 @@
+{
+  "max_len": 64,
+  "split_mode": "random",
+  "train_frac": 0.5,
+  "split_by_molecule": false,
+  "seed": 42,
+  "d_model": 64,
+  "n_layers": 2,
+  "n_heads": 4,
+  "d_ff": 128,
+  "dropout": 0.0,
+  "lr": 0.001,
+  "weight_decay": 0.3,
+  "n_steps": 6000,
+  "batch_size": 0,
+  "eval_every": 100,
+  "device": "mps",
+  "out_dir": "runs/control_seed42",
+  "shuffle_labels": true
+}

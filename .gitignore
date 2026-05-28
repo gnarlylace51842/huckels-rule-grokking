@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Trained model weights (regenerable via train.py; kept out to keep the repo light)
+*.pt
+
+# Local editor / harness state
+.claude/
+.DS_Store
+.vscode/
