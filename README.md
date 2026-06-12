@@ -1,6 +1,8 @@
 # huckels-rule-grokking
 
-Code for the paper *"Do Transformers Learn Hückel's Rule?"* (see `PAPER.md`).
+Code, data, and results for the project *"Do Transformers Learn Hückel's Rule?"* —
+a small transformer trained to classify aromaticity from molecular structure, and a
+mechanistic look at what it learns.
 
 The question that started this: Hückel's rule says a conjugated ring is aromatic
 with 4n+2 π electrons and antiaromatic with 4n. That's just `n_π mod 4` — the same

@@ -10,3 +10,10 @@ __pycache__/
 .claude/
 .DS_Store
 .vscode/
+
+# Manuscript / paper artifacts — not part of the public code+data release
+PAPER.md
+make_docx.py
+*.docx
+*.pdf
+submission/
